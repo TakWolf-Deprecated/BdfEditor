@@ -16,9 +16,38 @@
     <Design.DataContext>
         <vm:MainWindowViewModel />
     </Design.DataContext>
-
-    <StackPanel>
-        <TextBlock Text="MainWindow" />
-    </StackPanel>
+    
+    <NativeMenu.Menu>
+        <NativeMenu>
+            <NativeMenuItem 
+                Header="File">
+                <NativeMenu>                    
+                    <NativeMenuItem 
+                        Header="New…"
+                        Gesture="Meta+N" />
+                    <NativeMenuItem 
+                        Header="Open…"
+                        Gesture="Meta+O" />
+                </NativeMenu>
+            </NativeMenuItem>
+            <NativeMenuItem 
+                Header="Edit">
+                <NativeMenu>
+                    <NativeMenuItem 
+                        Header="New…" />
+                    <NativeMenuItem 
+                        Header="Open…" />
+                </NativeMenu>
+            </NativeMenuItem>
+        </NativeMenu>
+    </NativeMenu.Menu>
+    
+    <DockPanel>
+        <NativeMenuBar
+            DockPanel.Dock="Top" />
+        
+        <TextBlock 
+            Text="MainWindow" />
+    </DockPanel>
 
 </Window>

@@ -13,5 +13,16 @@
     <Application.Styles>
         <FluentTheme />
     </Application.Styles>
+    
+    <NativeMenu.Menu>
+        <NativeMenu>
+            <NativeMenuItem
+                Header="About BdfEditor" />
+            <NativeMenuItemSeparator />
+            <NativeMenuItem
+                Header="Settings…"
+                Gesture="Meta+," />
+        </NativeMenu>
+    </NativeMenu.Menu>
 
 </Application>
