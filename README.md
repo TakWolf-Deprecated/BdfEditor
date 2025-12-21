@@ -2,6 +2,24 @@
 
 An editor for [Glyph Bitmap Distribution Format (BDF) Fonts](https://en.wikipedia.org/wiki/Glyph_Bitmap_Distribution_Format).
 
+## Publish
+
+```shell
+dotnet publish --configuration Release --runtime win-x64
+```
+
+```shell
+dotnet publish --configuration Release --runtime linux-x64
+```
+
+```shell
+dotnet publish --configuration Release --runtime osx-arm64
+```
+
+```shell
+dotnet publish --configuration Release --runtime osx-x64
+```
+
 ## Dependencies
 
 - [Avalonia](https://avaloniaui.net)
