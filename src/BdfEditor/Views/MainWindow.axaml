@@ -4,18 +4,34 @@
     xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
     xmlns:vm="using:BdfEditor.ViewModels"
-    mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+    mc:Ignorable="d" d:DesignWidth="1024" d:DesignHeight="600"
     x:Class="BdfEditor.Views.MainWindow"
     x:DataType="vm:MainWindowViewModel"
     Title="BdfEditor"
-    Icon="/Assets/app-logo.ico">
+    Icon="/Assets/app-logo.ico"
+    Width="1024"
+    Height="600">
 
     <Design.DataContext>
         <vm:MainWindowViewModel />
     </Design.DataContext>
-
-    <StackPanel>
-        <TextBlock Text="MainWindow" />
-    </StackPanel>
+    
+    <Grid Background="{DynamicResource PrimaryBackground}" ColumnDefinitions="Auto, *">
+        <Border Padding="20" Background="{DynamicResource PrimaryBackgroundGradient}">
+            <Grid RowDefinitions="*, Auto">
+                <StackPanel Spacing="12">
+                    <Image Source="{SvgImage /Assets/Images/supercoil-svgrepo-com.svg}" Width="220" Height="110" />
+                    <Button Content="Home" HorizontalAlignment="Stretch" />
+                    <Button Content="Process" HorizontalAlignment="Stretch" />
+                    <Button Content="Actions" HorizontalAlignment="Stretch" />
+                    <Button Content="Macros" HorizontalAlignment="Stretch" />
+                    <Button Content="Reporter" HorizontalAlignment="Stretch" />
+                    <Button Content="History" HorizontalAlignment="Stretch" />
+                </StackPanel>
+                
+                <Button Grid.Row="1" Content="Settings" />
+            </Grid>
+        </Border>
+    </Grid>
 
 </Window>

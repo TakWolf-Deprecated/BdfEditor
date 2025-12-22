@@ -1,0 +1,22 @@
+<Styles 
+    xmlns="https://github.com/avaloniaui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <Design.PreviewWith>
+        <Border Padding="20" Background="{DynamicResource PrimaryBackgroundGradient}" Width="200">
+            <Button Content="Hello World" />
+        </Border>
+    </Design.PreviewWith>
+    
+    <Style Selector="Button">
+        <Setter Property="FontSize" Value="20" />
+        <Setter Property="Foreground" Value="{DynamicResource PrimaryForeground}" />
+        <Setter Property="Background" Value="{DynamicResource PrimaryBackground}" />
+    </Style>
+    
+    <Style Selector="Button:pointerover /template/ ContentPresenter">
+        <Setter Property="Foreground" Value="{DynamicResource PrimaryHoverForeground}" />
+        <Setter Property="Background" Value="{DynamicResource PrimaryHoverBackground}" />
+    </Style>
+
+</Styles>

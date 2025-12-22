@@ -23,6 +23,7 @@ dotnet publish --configuration Release --runtime osx-x64
 ## Dependencies
 
 - [Avalonia](https://avaloniaui.net)
+- [Svg.Skia](https://github.com/wieslawsoltes/Svg.Skia)
 - [CommunityToolkit.Mvvm](https://learn.microsoft.com/en-us/dotnet/communitytoolkit/mvvm/)
 - [BdfFont.NET](https://github.com/TakWolf/bdffont-dotnet)
 

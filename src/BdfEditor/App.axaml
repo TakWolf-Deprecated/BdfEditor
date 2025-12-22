@@ -12,6 +12,18 @@
 
     <Application.Styles>
         <FluentTheme />
+        <StyleInclude Source="Styles/AppStyles.axaml" />
     </Application.Styles>
+    
+    <Application.Resources>
+        <SolidColorBrush x:Key="PrimaryForeground">#CFCFCF</SolidColorBrush>
+        <SolidColorBrush x:Key="PrimaryBackground">#14172D</SolidColorBrush>
+        <SolidColorBrush x:Key="PrimaryHoverForeground">White</SolidColorBrush>
+        <SolidColorBrush x:Key="PrimaryHoverBackground">#333B5A</SolidColorBrush>
+        <LinearGradientBrush x:Key="PrimaryBackgroundGradient" StartPoint="0%, 0%" EndPoint="100%, 0%">
+            <GradientStop Offset="0" Color="#111214" />
+            <GradientStop Offset="1" Color="#151E3E" />
+        </LinearGradientBrush>
+    </Application.Resources>
 
 </Application>
